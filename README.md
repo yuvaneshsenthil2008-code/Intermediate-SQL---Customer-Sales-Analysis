@@ -16,7 +16,7 @@ The objective is to apply SQL techniques to transform raw sales data into meanin
 
 ## Database Preparation
 
-**Query:** [Test_Script.sql](Scripts/Test_Script.sql)
+**Query:** [0_create_view.sql](0_create_view.sql)
 
 - Joined the `sales` and `customer` tables to combine transaction and customer information.
 - Calculated `total_net_revenue` using `netprice * quantity * exchangerate`.
