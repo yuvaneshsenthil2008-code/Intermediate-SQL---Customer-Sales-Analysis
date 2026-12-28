@@ -132,8 +132,6 @@ The objective is to apply SQL techniques to transform raw sales data into meanin
 
 ```text
 SQL/
-├── Scripts/
-│   └── Test_Script.sql
 │
 ├── Diagrams/
 │   ├── erd_contoso.erd
