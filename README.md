@@ -128,6 +128,13 @@ The objective is to apply SQL techniques to transform raw sales data into meanin
 
 <img src="Diagrams/erd_contoso.png" alt="Contoso Database Entity Relationship Diagram" width="85%">
 
+## Dataset & Credits
+
+- **Dataset:** Contoso E-commerce Database
+- **Dataset Source:** [GitHub - Intermediate SQL Data Analytics Course](https://github.com/lukebarousse/Int_SQL_Data_Analytics_Course/releases/tag/v.0.0.0)
+- **Learning Resource:** [Intermediate SQL for Data Analytics - Luke Barousse](https://youtu.be/QKIGsShyEsQ)
+- **Instructor:** Luke Barousse
+  
 ## Project Structure
 
 ```text
